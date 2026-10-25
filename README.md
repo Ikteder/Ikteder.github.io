@@ -7,6 +7,7 @@ The companion interactive showcase is published separately at <https://ikteder.g
 ## Current status
 
 - Primary portfolio and printable CV are complete.
+- Refreshed 2026-10-25 for Summer 2027 internship recruiting, including the downloadable résumé and recent public GitHub projects.
 - Publications are split by peer-reviewed and preprint status.
 - Selected projects emphasize efficient AI, ML systems, deployment verification, and reproducible evaluation.
 - The layout includes keyboard focus states, reduced-motion support, a compact mobile menu, print styles, and structured metadata.
@@ -28,6 +29,6 @@ Serve this directory with any static file server, then open `index.html`. For ex
 ## Limitations
 
 - Publication counts and project selections are curated manually and should be reviewed when new work becomes public.
-- Featured projects include FallbackLens and RankQuake; the expanded directory also surfaces recent data-auditing, native iOS, concurrency, and browser-game work.
+- Featured projects include Po2QAT, LLM Agent Workflows, FallbackLens, and SCALE-Sim analysis for SPARQ. The expanded directory includes SchemaRoute, StreamReceipt, AgentTrace Canary, RankQuake, and broader engineering work.
 - The résumé contains public professional information, verified profile links, and experience details confirmed by the source résumé.
 - SPARQ is labeled as a submitted manuscript under review at IEEE Transactions on Artificial Intelligence; it is not represented as accepted or published.

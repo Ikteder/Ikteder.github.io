@@ -121,7 +121,7 @@ def bullet(text):
 
 story = [
     p("Ikteder Akhand Udoy", name_style),
-    p("AI/ML and Software Engineering", role_style),
+    p("ML Systems &amp; Efficient AI | Seeking Summer 2027 Internships", role_style),
     p(
         'Primary: <link href="mailto:ikteder.akhand@gmail.com">ikteder.akhand@gmail.com</link>  |  '
         'Boise State: <link href="mailto:iktederakhandudo989@u.boisestate.edu">iktederakhandudo989@u.boisestate.edu</link><br/>'
@@ -136,9 +136,9 @@ story = [
 
 story += section("Summary")
 story += [p(
-    "PhD researcher and software engineer with experience in applied machine learning, forecasting, data analytics, and AI-driven automation. "
-    "Strong in Python, SQL, pandas, NumPy, scikit-learn, PyTorch, and reproducible experimentation. Experienced building data pipelines, "
-    "predictive models, validation workflows, and decision-support tools that turn complex data into reliable business and technical insights."
+    "Boise State PhD researcher seeking Summer 2027 internships in ML engineering, applied AI research, ML systems, data science, and software engineering. "
+    "Builds reproducible Python/PyTorch training, evaluation, inference-benchmarking, and deployment-verification workflows. "
+    "Research focuses on power-of-two quantization, multiplier-free neural networks, LLM inference, computer vision, and edge AI."
 )]
 
 story += section("Education")
@@ -167,11 +167,11 @@ story += [
     bullet("Completed and delivered eight client projects through final handoff, meeting customer and project requirements."),
 ]
 
-story += section("Selected Data Science and AI Projects")
+story += section("Selected ML Systems and AI Projects")
 story += [
-    bullet("<b>Demand Forecasting and Inventory Decision Support</b> - Built a retail time-series forecasting pipeline using lag, rolling, promotion, holiday, and calendar features; compared baselines with RMSE, MAE, and MAPE and translated predictions into inventory-risk support."),
-    bullet("<b>Customer Churn and Revenue Risk Analytics</b> - Developed a Python/SQL workflow for cleaning, feature engineering, churn prediction, segmentation, revenue-risk prioritization, model comparison, and dashboard-ready outputs."),
-    bullet("<b>Dataset Quality and Leakage Detection Platform</b> - Built a reusable framework for detecting missingness, duplicates, split leakage, label conflicts, outliers, imbalance, and distribution drift across tabular, image, and time-series datasets."),
+    bullet('<b><link href="https://github.com/Ikteder/Po2QAT-Power-of-Two-Quantization-Algorithm">Po2QAT</link></b> - Implemented reproducible power-of-two quantization-aware training examples for compact CNN, ViT, and language models, with inspectable exports and evaluation workflows.'),
+    bullet('<b><link href="https://github.com/Ikteder/scale-sim-v3-sparq-k1">SCALE-Sim Analysis for SPARQ</link></b> - Reconstructed scheduling and memory-traffic experiments across five compact model topologies. Reports constrained weighted-subgraph simulation, not measured silicon or full-model speedups.'),
+    bullet('<b><link href="https://github.com/Ikteder/model-export-verification-benchmarking-toolkit">Model Export and Benchmarking Toolkit</link></b> - Built model export, cross-runtime output-parity checks, inference benchmarks, failure records, and deployment reports using ONNX Runtime and Python.'),
 ]
 
 story += section("Technical Skills")
@@ -202,7 +202,7 @@ doc = SimpleDocTemplate(
     leftMargin=0.44 * inch,
     topMargin=0.35 * inch,
     bottomMargin=0.34 * inch,
-    title="Ikteder Akhand Udoy - AI/ML and Software Engineering Resume",
+    title="Ikteder Akhand Udoy - Summer 2027 ML and AI Internship Resume",
     author="Ikteder Akhand Udoy",
 )
 doc.build(story)
