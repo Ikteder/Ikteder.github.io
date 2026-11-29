@@ -29,6 +29,7 @@ dialog{width:min(660px,calc(100% - 32px));max-height:88dvh;padding:0;border:1px 
 @media(max-width:620px){.hero-description{font-size:1rem}.hero{padding-bottom:45px}.scene{bottom:40px}.scene-hint{bottom:-25px}.scene-bottom{bottom:5px}.project-meta{flex-direction:row;flex-wrap:wrap}.about-timeline>div{grid-template-columns:1fr;gap:2px}.about-timeline span{grid-row:auto}.contact-section{padding:28px 23px}.about-photo{width:88%}}
 
 /* Matte monochrome: editorial typography, quiet borders, and restrained surfaces. */
+::selection{background:#d6d6d6;color:#111}.skip-link{background:#ededed;color:#111}.contact-section :is(a,button):focus-visible{outline-color:#111}
 .site-header{backdrop-filter:blur(16px)}
 .nav-shell{height:96px}.brand{gap:13px;font-size:1.45rem;font-weight:400;letter-spacing:-.045em}.brand svg{width:33px;height:33px;color:#dedede}.brand:hover svg{transform:none}.brand-surname{color:#9b9b9b}.nav-contact{border-radius:0;border-color:#444;padding:10px 20px}.contact-dot{background:#ddd}
 .hero{padding-block:85px 80px;min-height:760px;gap:35px}.hero-copy .eyebrow{color:#a5a5a5;font-weight:400;font-size:.75rem;letter-spacing:.17em}.hero h1{font-weight:400;line-height:1.03;letter-spacing:-.065em;margin-top:27px}.hero h1>span{font-family:Georgia,'Times New Roman',serif;font-style:italic;color:#f2f2f2;font-size:1.02em;letter-spacing:-.06em}.hero-description{color:#a9a9a9;line-height:1.9;max-width:470px}.hero-description strong{color:#ededed}
