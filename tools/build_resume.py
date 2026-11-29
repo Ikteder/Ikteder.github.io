@@ -121,7 +121,7 @@ def bullet(text):
 
 story = [
     p("Ikteder Akhand Udoy", name_style),
-    p("ML Systems &amp; Efficient AI | Seeking Summer 2027 Internships", role_style),
+    p("ML Systems &amp; Efficient AI | Research, Engineering &amp; Teaching", role_style),
     p(
         'Primary: <link href="mailto:ikteder.akhand@gmail.com">ikteder.akhand@gmail.com</link>  |  '
         'Boise State: <link href="mailto:iktederakhandudo989@u.boisestate.edu">iktederakhandudo989@u.boisestate.edu</link><br/>'
@@ -136,7 +136,7 @@ story = [
 
 story += section("Summary")
 story += [p(
-    "Boise State PhD researcher seeking Summer 2027 internships in ML engineering, applied AI research, ML systems, data science, and software engineering. "
+    "Boise State PhD researcher open to full-time research, ML engineering, software engineering, data science, and teaching roles. "
     "Builds reproducible Python/PyTorch training, evaluation, inference-benchmarking, and deployment-verification workflows. "
     "Research focuses on power-of-two quantization, multiplier-free neural networks, LLM inference, computer vision, and edge AI."
 )]
@@ -170,7 +170,7 @@ story += [
 story += section("Selected ML Systems and AI Projects")
 story += [
     bullet('<b><link href="https://github.com/Ikteder/Po2QAT-Power-of-Two-Quantization-Algorithm">Po2QAT</link></b> - Implemented reproducible power-of-two quantization-aware training examples for compact CNN, ViT, and language models, with inspectable exports and evaluation workflows.'),
-    bullet('<b><link href="https://github.com/Ikteder/scale-sim-v3-sparq-k1">SCALE-Sim Analysis for SPARQ</link></b> - Reconstructed scheduling and memory-traffic experiments across five compact model topologies. Reports constrained weighted-subgraph simulation, not measured silicon or full-model speedups.'),
+    bullet('<b><link href="https://github.com/Ikteder/scalesim-windows-lab">SCALE-Sim Student Lab</link></b> - Built a checked Windows lab for accelerator scheduling, memory traffic, and array-size comparisons, with native setup and an optional WSL energy workflow. Simulation is distinct from physical-chip measurements.'),
     bullet('<b><link href="https://github.com/Ikteder/model-export-verification-benchmarking-toolkit">Model Export and Benchmarking Toolkit</link></b> - Built model export, cross-runtime output-parity checks, inference benchmarks, failure records, and deployment reports using ONNX Runtime and Python.'),
 ]
 
@@ -202,7 +202,7 @@ doc = SimpleDocTemplate(
     leftMargin=0.44 * inch,
     topMargin=0.35 * inch,
     bottomMargin=0.34 * inch,
-    title="Ikteder Akhand Udoy - Summer 2027 ML and AI Internship Resume",
+    title="Ikteder Akhand Udoy - ML Research, Engineering and Teaching Resume",
     author="Ikteder Akhand Udoy",
 )
 doc.build(story)

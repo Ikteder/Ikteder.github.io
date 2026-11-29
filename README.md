@@ -1,34 +1,55 @@
 # Ikteder Akhand Udoy | Portfolio
 
-Personal research and engineering portfolio published at <https://ikteder.github.io/>.
+Research, engineering, and teaching portfolio at <https://ikteder.github.io/>.
+Designed for recruiters, hiring teams, and academic collaborators. PhD expected December 2027.
 
-The companion interactive showcase is published separately at <https://ikteder.github.io/portfolio-showcase/>. Each site links prominently to the other.
+## Experience
 
-## Current status
-
-- Primary portfolio and printable CV are complete.
-- Refreshed 2026-10-25 for Summer 2027 internship recruiting, including the downloadable r√©sum√© and recent public GitHub projects.
-- Publications are split by peer-reviewed and preprint status.
-- Selected projects emphasize efficient AI, ML systems, deployment verification, and reproducible evaluation.
-- The layout includes keyboard focus states, reduced-motion support, a compact mobile menu, print styles, and structured metadata.
+- Responsive editorial layout, original SVG project diagrams, and an optional Three.js sculpture.
+- Three sculpture arrangements, a motion pause control, reduced-motion support, and offscreen/hidden-tab suspension.
+- Six featured project stories with accessible native dialogs and filters.
+- A searchable collection of 21 additional public projects.
+- An interactive signed power-of-two rounding sketch, explicitly labeled as an illustration.
+- Six research outputs with peer-reviewed, preprint, and under-review status preserved.
+- Research and teaching background, printable CV, and a downloadable one-page rÈsumÈ.
 
 ## Run locally
 
-Serve this directory with any static file server, then open `index.html`. For example, Python‚Äôs built-in HTTP server can serve the site without installing dependencies.
+Serve the repository root, for example:
 
-## Structure
+```sh
+python -m http.server 4173
+```
 
-- `index.html`: portfolio content and metadata
-- `styles.css`: responsive and print styling
-- `script.js`: mobile menu and footer year
-- `cv.html`: browser-friendly r√©sum√© and printable CV view
-- `output/pdf/Ikteder_Akhand_Udoy_Resume.pdf`: downloadable one-page r√©sum√©
-- `assets/portrait.jpg`: optimized portrait
-- `docs/`: dated notes and decisions
+Open <http://localhost:4173>. No installation or build is required to serve the checked-in site.
+GitHub Pages publishes `master` from the repository root. There is no separate hosting service.
 
-## Limitations
+## Edit
 
-- Publication counts and project selections are curated manually and should be reviewed when new work becomes public.
-- Featured projects include Po2QAT, LLM Agent Workflows, FallbackLens, and SCALE-Sim analysis for SPARQ. The expanded directory includes SchemaRoute, StreamReceipt, AgentTrace Canary, RankQuake, and broader engineering work.
-- The r√©sum√© contains public professional information, verified profile links, and experience details confirmed by the source r√©sum√©.
-- SPARQ is labeled as a submitted manuscript under review at IEEE Transactions on Artificial Intelligence; it is not represented as accepted or published.
+Content lives in `index.html`; layout in `styles.css`; page interactions in `script.js`.
+The portrait, variable fonts, and runtime graphics are self-hosted. Visitors require no CDN connections.
+
+After editing `assets/scene.js`, rebuild the checked-in scene bundle:
+
+```sh
+npm ci
+npm run build
+```
+
+The dependency versions are pinned in `package-lock.json`. Third-party notices are in `THIRD_PARTY_NOTICES.md`.
+To regenerate the rÈsumÈ, install Python `reportlab`, then run `python tools/build_resume.py`.
+
+## Content rules
+
+- Keep publication and submission status explicit. SPARQ is submitted and under review, not accepted.
+- Link public repositories and describe their documented scope; do not imply production adoption or general benchmark wins.
+- Project illustrations are concept diagrams. The browser quantization sketch is not an inference benchmark.
+- Keep the expected PhD completion date and role interests current across the site, CV, and rÈsumÈ.
+- The older interactive ML demo remains discoverable at <https://ikteder.github.io/portfolio-showcase/>.
+
+## Validation
+
+The November 2026 redesign was browser-checked at 320, 390, 768, 1024, and 1440 CSS pixels;
+tested for filtering, search, modal focus return, keyboard dismissal, scene modes, email copying, and quantization edge cases;
+and checked with axe for WCAG A/AA violations on desktop and mobile. Static/no-JavaScript and unavailable-WebGL fallbacks were exercised.
+This is automated and visual QA, not a claim of a complete accessibility audit.
