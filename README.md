@@ -5,7 +5,7 @@ Designed for recruiters, hiring teams, and academic collaborators. PhD expected 
 
 ## Experience
 
-- Responsive editorial layout, original SVG project diagrams, and an optional Three.js sculpture.
+- Matte black-and-white editorial layout, personal IU monogram, original SVG project diagrams, and a monochrome Three.js sculpture.
 - Three sculpture arrangements, a motion pause control, reduced-motion support, and offscreen/hidden-tab suspension.
 - Six featured project stories with accessible native dialogs and filters.
 - A searchable collection of 21 additional public projects.
@@ -27,7 +27,7 @@ GitHub Pages publishes `master` from the repository root. There is no separate h
 ## Edit
 
 Content lives in `index.html`; layout in `styles.css`; page interactions in `script.js`.
-The portrait, variable fonts, and runtime graphics are self-hosted. Visitors require no CDN connections.
+The newer grey-suit portrait (`assets/portrait.jpg`), variable fonts, and runtime graphics are self-hosted. The older `portrait1.jpg` is retained only as an unused historical asset. Visitors require no CDN connections.
 
 After editing `assets/scene.js`, rebuild the checked-in scene bundle:
 

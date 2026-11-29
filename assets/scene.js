@@ -20,16 +20,16 @@ try {
   // WebGL stays optional: the entire portfolio has a static SVG fallback.
   renderer = new THREE.WebGLRenderer({alpha: true, antialias: true, powerPreference: 'low-power'});
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
-  renderer.setClearColor(0xf7f9fa, 0);
+  renderer.setClearColor(0x0c0c0c, 0);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   host.append(renderer.domElement);
   renderer.domElement.setAttribute('aria-hidden', 'true');
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(38, 1, .1, 50);
   camera.position.set(0, 0, 8.6);
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x8c7970, 2.9));
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x383838, 2.9));
   const key = new THREE.DirectionalLight(0xffffff, 4.5); key.position.set(-3, 5, 4); scene.add(key);
-  const fill = new THREE.DirectionalLight(0xffaa68, 2); fill.position.set(4, -1, 2); scene.add(fill);
+  const fill = new THREE.DirectionalLight(0xffffff, 2); fill.position.set(4, -1, 2); scene.add(fill);
   const sculpture = new THREE.Group(); scene.add(sculpture);
   sculpture.rotation.set(.1, -.35, -.12);
   const count = 164;
@@ -51,12 +51,12 @@ try {
   let positions = network.map(point => point.clone());
   let target = network;
   const sphereGeometry = new THREE.SphereGeometry(1, 12, 9);
-  const material = new THREE.MeshStandardMaterial({color:0xd75d2c, roughness:.31, metalness:.3});
+  const material = new THREE.MeshStandardMaterial({color:0xeeeeee, roughness:.68, metalness:.12});
   const nodes = new THREE.InstancedMesh(sphereGeometry, material, count);
   nodes.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
   sculpture.add(nodes);
   const dummy = new THREE.Object3D();
-  const colors = [0xd35d32, 0xe07543, 0x425f64, 0xcac8bc];
+  const colors = [0xf1f1f1, 0xbdbdbd, 0x7c7c7c, 0xe0e0e0];
   for (let i=0; i<count; i++) nodes.setColorAt(i,new THREE.Color(i%13===0?colors[2]:i%9===0?colors[3]:i%3===0?colors[1]:colors[0]));
   const links = [];
   for (let i=0; i<count; i++) {
@@ -66,11 +66,11 @@ try {
   const lineData = new Float32Array(links.length*6);
   const lineGeometry = new THREE.BufferGeometry();
   lineGeometry.setAttribute('position',new THREE.BufferAttribute(lineData,3).setUsage(THREE.DynamicDrawUsage));
-  const wires = new THREE.LineSegments(lineGeometry,new THREE.LineBasicMaterial({color:0x586f73,transparent:true,opacity:.22}));
+  const wires = new THREE.LineSegments(lineGeometry,new THREE.LineBasicMaterial({color:0xc3c3c3,transparent:true,opacity:.31}));
   sculpture.add(wires);
   const ringGroup = new THREE.Group(); sculpture.add(ringGroup);
   for(let i=0;i<2;i++){
-    const ring = new THREE.Mesh(new THREE.TorusGeometry(2.17+i*.12,.005,4,160),new THREE.MeshBasicMaterial({color:0x81969a,transparent:true,opacity:.38}));
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(2.17+i*.12,.005,4,160),new THREE.MeshBasicMaterial({color:0xb2b2b2,transparent:true,opacity:.34}));
     ring.rotation.set(.7+i*1.1,.35+i*.45,-.3); ringGroup.add(ring);
   }
   let pointerX=0,pointerY=0,elapsed=0,last=0,frame=0;
@@ -83,7 +83,7 @@ try {
     for (let i=0;i<count;i++) {
       if(positions[i].distanceToSquared(target[i])>1e-6) changed = true;
       positions[i].lerp(target[i],alpha);
-      dummy.position.copy(positions[i]); dummy.scale.setScalar((i%13===0?.075:.043)*seeds[i]);dummy.updateMatrix();
+      dummy.position.copy(positions[i]); dummy.scale.setScalar((i%13===0?.08:.048)*seeds[i]);dummy.updateMatrix();
       nodes.setMatrixAt(i,dummy.matrix);
     }
     nodes.instanceMatrix.needsUpdate=true;
