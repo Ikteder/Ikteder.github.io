@@ -67,7 +67,7 @@ ticks.forEach(value => {
   const tick = document.createElementNS(svgNS, 'line');
   tick.setAttribute('x1', chartX(value)); tick.setAttribute('x2', chartX(value));
   tick.setAttribute('y1', 80); tick.setAttribute('y2', 91);
-  tick.setAttribute('stroke', '#89979e'); tick.setAttribute('stroke-width', '1');
+  tick.setAttribute('stroke', '#888888'); tick.setAttribute('stroke-width', '1');
   document.querySelector('#quant-ticks').append(tick);
 });
 function updateQuantization() {
