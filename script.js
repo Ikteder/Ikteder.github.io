@@ -123,15 +123,25 @@ function revealAnchor() {
 }
 addEventListener('hashchange',revealAnchor);revealAnchor();
 
-// The decorative study loads only when requested; the introduction and work stay fast.
-const interactiveStudy = document.querySelector('.interactive-study');
+// Load the visible network as it approaches the viewport.
+const interactiveStudy = document.querySelector('#network-study');
 let sceneLoadStarted = false;
-interactiveStudy.addEventListener('toggle', () => {
-  if (!interactiveStudy.open || sceneLoadStarted) return;
+function loadNetworkStudy() {
+  if (sceneLoadStarted) return;
   sceneLoadStarted = true;
-  import('/assets/scene.bundle.js?v=20261130-recruiter').catch(() => {
+  import('/assets/scene.bundle.js?v=20261130-network').catch(() => {
     document.querySelectorAll('[data-scene]').forEach(button => { button.disabled = true; });
     document.querySelector('#motion-toggle').hidden = true;
     document.querySelector('.scene-hint').textContent = 'Static illustration';
   });
-});
+}
+if ('IntersectionObserver' in window) {
+  const networkLoader = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.isIntersecting)) return;
+    loadNetworkStudy();
+    networkLoader.disconnect();
+  }, {rootMargin: '120px'});
+  networkLoader.observe(interactiveStudy);
+} else {
+  loadNetworkStudy();
+}

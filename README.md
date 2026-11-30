@@ -7,7 +7,7 @@ Designed for recruiters, hiring teams, and academic collaborators. PhD Student i
 
 - White-led editorial layout with soft red, green, and blue accents, personal IAU monogram, original SVG project diagrams, and a subtly colored Three.js sculpture.
 - Full-name introduction with portrait, current roles and dates, early experience and capabilities, and direct hiring links.
-- Three sculpture arrangements in a secondary research disclosure, loaded only on request, with pause/reduced-motion support and offscreen suspension.
+- Three sculpture arrangements in a visible study immediately before Background & Capabilities, loaded near the viewport, with pause/reduced-motion support and offscreen suspension.
 - Six featured projects with actual project names, visible evidence, explicit code links, accessible project briefs, and filters.
 - A searchable collection of 21 additional public projects.
 - An interactive signed power-of-two rounding sketch, explicitly labeled as an illustration.
