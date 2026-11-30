@@ -5,13 +5,13 @@ Designed for recruiters, hiring teams, and academic collaborators. PhD expected 
 
 ## Experience
 
-- Matte black-and-white editorial layout, personal IU monogram, original SVG project diagrams, and a monochrome Three.js sculpture.
+- White-led editorial layout with soft red, green, and blue accents, personal IU monogram, original SVG project diagrams, and a subtly colored Three.js sculpture.
 - Three sculpture arrangements, a motion pause control, reduced-motion support, and offscreen/hidden-tab suspension.
 - Six featured project stories with accessible native dialogs and filters.
 - A searchable collection of 21 additional public projects.
 - An interactive signed power-of-two rounding sketch, explicitly labeled as an illustration.
 - Six research outputs with peer-reviewed, preprint, and under-review status preserved.
-- Research and teaching background, printable CV, and a downloadable one-page résumé.
+- Research and teaching background, printable CV, and a downloadable one-page rÃ©sumÃ©.
 
 ## Run locally
 
@@ -37,14 +37,14 @@ npm run build
 ```
 
 The dependency versions are pinned in `package-lock.json`. Third-party notices are in `THIRD_PARTY_NOTICES.md`.
-To regenerate the résumé, install Python `reportlab`, then run `python tools/build_resume.py`.
+To regenerate the rÃ©sumÃ©, install Python `reportlab`, then run `python tools/build_resume.py`.
 
 ## Content rules
 
 - Keep publication and submission status explicit. SPARQ is submitted and under review, not accepted.
 - Link public repositories and describe their documented scope; do not imply production adoption or general benchmark wins.
 - Project illustrations are concept diagrams. The browser quantization sketch is not an inference benchmark.
-- Keep the expected PhD completion date and role interests current across the site, CV, and résumé.
+- Keep the expected PhD completion date and role interests current across the site, CV, and rÃ©sumÃ©.
 - The older interactive ML demo remains discoverable at <https://ikteder.github.io/portfolio-showcase/>.
 
 ## Validation
