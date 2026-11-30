@@ -121,7 +121,7 @@ def bullet(text):
 
 story = [
     p("Ikteder Akhand Udoy", name_style),
-    p("ML Systems &amp; Efficient AI | Research, Engineering &amp; Teaching", role_style),
+    p("PhD Student in Computing | ML Systems &amp; Efficient AI", role_style),
     p(
         'Primary: <link href="mailto:ikteder.akhand@gmail.com">ikteder.akhand@gmail.com</link>  |  '
         'Boise State: <link href="mailto:iktederakhandudo989@u.boisestate.edu">iktederakhandudo989@u.boisestate.edu</link><br/>'
@@ -136,14 +136,14 @@ story = [
 
 story += section("Summary")
 story += [p(
-    "Boise State PhD researcher open to full-time research, ML engineering, software engineering, data science, and teaching roles. "
+    "PhD Student in Computing at Boise State University since 2023, Graduate Research Assistant, and Teaching Assistant, open to full-time research, ML engineering, software engineering, data science, and teaching roles. "
     "Builds reproducible Python/PyTorch training, evaluation, inference-benchmarking, and deployment-verification workflows. "
     "Research focuses on power-of-two quantization, multiplier-free neural networks, LLM inference, computer vision, and edge AI."
 )]
 
 story += section("Education")
 story += [
-    two_col("Boise State University", "Expected Dec 2027", "PhD in Computing, Data Science and Machine Learning"),
+    two_col("Boise State University", "2023-Present<br/>Expected Dec 2027", "PhD in Computing, Data Science and Machine Learning"),
     two_col("American International University-Bangladesh", "2017-2021", "B.S. in Computer Science and Engineering"),
 ]
 

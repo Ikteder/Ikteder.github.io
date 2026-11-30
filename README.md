@@ -1,16 +1,17 @@
 # Ikteder Akhand Udoy | Portfolio
 
 Research, engineering, and teaching portfolio at <https://ikteder.github.io/>.
-Designed for recruiters, hiring teams, and academic collaborators. PhD expected December 2027.
+Designed for recruiters, hiring teams, and academic collaborators. PhD Student in Computing since 2023, alongside Graduate Research Assistant and Teaching Assistant roles. PhD expected December 2027.
 
 ## Experience
 
-- White-led editorial layout with soft red, green, and blue accents, personal IU monogram, original SVG project diagrams, and a subtly colored Three.js sculpture.
-- Three sculpture arrangements, a motion pause control, reduced-motion support, and offscreen/hidden-tab suspension.
-- Six featured project stories with accessible native dialogs and filters.
+- White-led editorial layout with soft red, green, and blue accents, personal IAU monogram, original SVG project diagrams, and a subtly colored Three.js sculpture.
+- Full-name introduction with portrait, current roles and dates, early experience and capabilities, and direct hiring links.
+- Three sculpture arrangements in a secondary research disclosure, loaded only on request, with pause/reduced-motion support and offscreen suspension.
+- Six featured projects with actual project names, visible evidence, explicit code links, accessible project briefs, and filters.
 - A searchable collection of 21 additional public projects.
 - An interactive signed power-of-two rounding sketch, explicitly labeled as an illustration.
-- Six research outputs with peer-reviewed, preprint, and under-review status preserved.
+- Six research outputs visible by default, with peer-reviewed, preprint, and under-review status preserved.
 - Research and teaching background, printable CV, and a downloadable one-page résumé.
 
 ## Run locally
