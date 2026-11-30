@@ -21,7 +21,7 @@ document.addEventListener('keydown', event => {
 document.addEventListener('click', event => {
   if (!event.target.closest('.site-header')) closeMenu();
 });
-matchMedia('(min-width: 621px)').addEventListener('change', closeMenu);
+matchMedia('(min-width: 801px)').addEventListener('change', closeMenu);
 
 const cards = [...document.querySelectorAll('.project-card')];
 document.querySelectorAll('[data-filter]').forEach(button => {
@@ -122,3 +122,16 @@ function revealAnchor() {
   }
 }
 addEventListener('hashchange',revealAnchor);revealAnchor();
+
+// The decorative study loads only when requested; the introduction and work stay fast.
+const interactiveStudy = document.querySelector('.interactive-study');
+let sceneLoadStarted = false;
+interactiveStudy.addEventListener('toggle', () => {
+  if (!interactiveStudy.open || sceneLoadStarted) return;
+  sceneLoadStarted = true;
+  import('/assets/scene.bundle.js?v=20261130-recruiter').catch(() => {
+    document.querySelectorAll('[data-scene]').forEach(button => { button.disabled = true; });
+    document.querySelector('#motion-toggle').hidden = true;
+    document.querySelector('.scene-hint').textContent = 'Static illustration';
+  });
+});
